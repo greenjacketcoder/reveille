@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="MacAlert/Assets.xcassets/AppIcon.appiconset/icon_128x128.png" alt="" width="96" height="96">
+
 # Reveille
+
+**Full-screen meeting alerts for your Mac menu bar. Free and open source.**
 
 [![How to install](https://img.shields.io/badge/How_to_install-gray?label=%F0%9F%93%A5)](#installation)
 [![Latest release](https://img.shields.io/github/v/release/greenjacketcoder/reveille?label=Latest%20release)](https://github.com/greenjacketcoder/reveille/releases/latest)
@@ -11,6 +17,12 @@
 [![Swift](https://img.shields.io/badge/swift-5.0-F05138?logo=swift&logoColor=white)](https://github.com/greenjacketcoder/reveille)
 [![License: MIT](https://img.shields.io/github/license/greenjacketcoder/reveille)](LICENSE)
 
+[Install](#installation) · [Features](#features) · [Privacy](#privacy) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
+
+</div>
+
+---
+
 A free, open-source macOS meeting reminder app — similar to Chime, but completely free.
 
 Reveille lives in your menu bar, watches your calendars, and puts a full-screen, impossible-to-ignore alert in front of you before each meeting.
@@ -18,6 +30,20 @@ Reveille lives in your menu bar, watches your calendars, and puts a full-screen,
 <p align="center">
   <img src="docs/screenshots/meeting_alert.png" alt="Reveille full-screen meeting alert" width="700">
 </p>
+
+## Contents
+
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Settings](#settings)
+- [How It Works](#how-it-works)
+- [Privacy](#privacy)
+- [Changelog](#changelog)
+- [Contributing](#contributing)
+- [Star History](#star-history)
+- [License](#license)
 
 ## Screenshots
 
